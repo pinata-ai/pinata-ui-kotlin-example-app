@@ -15,6 +15,7 @@ import com.pinata.ui.MarketplaceOpenEvent
 import com.pinata.ui.OnMarketplaceOpenListener
 import com.pinata.ui.OnPinataErrorListener
 import com.pinata.ui.PinataComponentView
+import com.pinata.ui.PinataCreditEngineView
 import com.pinata.ui.PinataEnvironment
 import com.pinata.ui.PinataFullShoppingView
 import com.pinata.ui.PinataMarketplacePreviewView
@@ -56,6 +57,7 @@ class MainActivity : AppCompatActivity() {
         R.id.wallet -> showWallet()
         R.id.preview -> showPreview()
         R.id.fullShopping -> showFullShopping(event = null, backTo = null)
+        R.id.creditEngine -> showCreditEngine()
         R.id.logout -> logout()
       }
       true
@@ -94,6 +96,8 @@ class MainActivity : AppCompatActivity() {
     },
     backTo,
   )
+
+  private fun showCreditEngine() = show(R.id.creditEngine, PinataCreditEngineView(this))
 
   // The views are single-use, so every screen change creates a new one.
   private fun show(menuItem: Int, view: PinataComponentView, backTo: (() -> Unit)? = null) {

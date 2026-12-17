@@ -9,6 +9,7 @@
   <string name="wallet">Wallet</string>
   <string name="preview">Preview</string>
   <string name="full_shopping">Full Shopping</string>
+  <string name="credit_engine">Credit Engine</string>
   <string name="open_menu">Open menu</string>
   <string name="close_menu">Close menu</string>
 </resources>
